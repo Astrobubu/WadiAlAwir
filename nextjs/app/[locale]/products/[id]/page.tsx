@@ -7,6 +7,10 @@ import ProductGallery from '@/components/ProductGallery'
 import AddToCartButton from '@/components/AddToCartButton'
 import ProductCard from '@/components/ProductCard'
 import { getCategoryContent } from '@/lib/catalog'
+
+// Google Merchant listings validate `category` against the Google product taxonomy (English).
+// Localised names (e.g. Arabic) are flagged as "Invalid value in field category".
+const GOOGLE_PRODUCT_CATEGORY = 'Vehicles & Parts > Vehicle Parts & Accessories'
 import {
   absoluteUrl,
   isLocale,
@@ -112,7 +116,7 @@ export default async function ProductDetailPage({ params }: ProductDetailProps) 
         sku: product.slug,
         name,
         description,
-        category: category?.name[lang],
+        category: GOOGLE_PRODUCT_CATEGORY,
         image: galleryImages.map((img) => img.url),
         offers: {
           '@type': 'Offer',
