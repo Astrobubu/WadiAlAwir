@@ -6,11 +6,19 @@ import Link from 'next/link'
 import ProductGallery from '@/components/ProductGallery'
 import AddToCartButton from '@/components/AddToCartButton'
 import ProductCard from '@/components/ProductCard'
+import FaqAccordion from '@/components/FaqAccordion'
 import { getCategoryContent } from '@/lib/catalog'
 
 // Google Merchant listings validate `category` against the Google product taxonomy (English).
 // Localised names (e.g. Arabic) are flagged as "Invalid value in field category".
 const GOOGLE_PRODUCT_CATEGORY = 'Vehicles & Parts > Vehicle Parts & Accessories'
+import {
+  productFacts,
+  productFaq,
+  productFullName,
+  productMetaDescription,
+  productMetaTitle,
+} from '@/lib/productSeo'
 import {
   absoluteUrl,
   isLocale,
@@ -43,14 +51,14 @@ export async function generateMetadata({ params }: ProductDetailProps): Promise<
     return { title: locale === 'ar' ? 'منتج غير موجود' : 'Product Not Found' }
   }
 
-  const name = product.name[lang]
-  const description = product.description[lang]
+  const name = productMetaTitle(product, lang)
+  const description = productMetaDescription(product, lang)
   const imageUrl = product.thumbnail
     ? urlFor(product.thumbnail).width(1200).height(630).url()
     : undefined
 
   return {
-    title: name,
+    title: { absolute: name },
     description,
     alternates: localizedAlternates(lang, `/products/${id}`),
     openGraph: {
@@ -106,6 +114,11 @@ export default async function ProductDetailPage({ params }: ProductDetailProps) 
     })
   }
 
+  const facts = productFacts(product, lang, category?.name[lang])
+  const faq = productFaq(product, lang)
+
+  // Merchant listing: Google Merchant Center crawls these pages, and rejects products without availability.
+  // Published products are ones the shop sells; orders are confirmed on WhatsApp.
   const schemaProduct = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -114,17 +127,32 @@ export default async function ProductDetailPage({ params }: ProductDetailProps) 
         '@id': absoluteUrl(lang, `/products/${id}`),
         url: absoluteUrl(lang, `/products/${id}`),
         sku: product.slug,
-        name,
+        name: productFullName(product, lang),
         description,
         category: GOOGLE_PRODUCT_CATEGORY,
         image: galleryImages.map((img) => img.url),
+        itemCondition: 'https://schema.org/NewCondition',
+        ...(carModelName
+          ? { isAccessoryOrSparePartFor: { '@type': 'Product', name: carModelName } }
+          : {}),
         offers: {
           '@type': 'Offer',
           url: absoluteUrl(lang, `/products/${id}`),
           priceCurrency: product.currency ?? 'AED',
           price: product.price,
+          availability: 'https://schema.org/InStock',
+          itemCondition: 'https://schema.org/NewCondition',
           seller: { '@type': 'AutoPartsStore', name: SITE_NAME },
         },
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': absoluteUrl(lang, `/products/${id}`) + '#faq',
+        mainEntity: faq.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
       },
       {
         '@type': 'BreadcrumbList',
@@ -238,7 +266,13 @@ export default async function ProductDetailPage({ params }: ProductDetailProps) 
                 </div>
               )}
 
-              <p className="product-page__desc">{description}</p>
+              {description
+                .split(/\n\s*\n/)
+                .map((paragraph) => paragraph.trim())
+                .filter(Boolean)
+                .map((paragraph, i) => (
+                  <p key={i} className="product-page__desc">{paragraph}</p>
+                ))}
 
               {features.length > 0 && (
                 <ul className="product-page__features">
@@ -265,6 +299,29 @@ export default async function ProductDetailPage({ params }: ProductDetailProps) 
                 />
               </div>
             </div>
+          </div>
+
+          {/* Product details and FAQ: crawlable, in the page language */}
+          <div className="product-page__more">
+            <section className="product-page__details" aria-labelledby="product-details-title">
+              <h2 id="product-details-title" className="product-page__section-title">
+                {lang === 'ar' ? 'تفاصيل المنتج' : 'Product details'}
+              </h2>
+              <dl className="product-page__facts">
+                {facts.map((fact) => (
+                  <div key={fact.label}>
+                    <dt>{fact.label}</dt>
+                    <dd>{fact.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+            <section className="product-page__faq" aria-labelledby="product-faq-title">
+              <h2 id="product-faq-title" className="product-page__section-title">
+                {lang === 'ar' ? 'أسئلة شائعة' : 'Questions about this product'}
+              </h2>
+              <FaqAccordion items={faq} />
+            </section>
           </div>
         </div>
       </section>

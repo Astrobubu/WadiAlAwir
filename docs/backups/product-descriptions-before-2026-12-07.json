@@ -1,0 +1,452 @@
+[
+ {
+  "id": "c7c7a55e-9049-487f-8b38-c07cdebf0b55",
+  "slug": "mud-flaps",
+  "description_en": "Specially designed mud flaps to reduce dirt, stones, and water spray. Preserves paintwork.",
+  "description_ar": "واقيات طين مصممة خصيصاً لتقليل الأوساخ والحصى ورذاذ الماء"
+ },
+ {
+  "id": "742c5f7c-c03b-4ce9-96d0-c24ed2e0d3ac",
+  "slug": "crystal-gear-lever",
+  "description_en": "Premium crystal gear lever handle for Jetour T2. Elegant design that upgrades your interior with a luxurious look.",
+  "description_ar": "مقبض ناقل حركة كريستال فاخر لجيتور T2. تصميم أنيق يرتقي بداخلية سيارتك بمظهر فخم"
+ },
+ {
+  "id": "0b10fbfc-1c2e-469e-97e6-681f6ae1657b",
+  "slug": "fog-light",
+  "description_en": "High-performance fog lights for Jetour T2. Price includes professional fitting and installation.",
+  "description_ar": "أضواء ضباب عالية الأداء لجيتور T2. السعر يشمل التركيب الاحترافي"
+ },
+ {
+  "id": "e7206f85-0149-4407-8b0a-36ddc7e1baff",
+  "slug": "spare-tire-cover",
+  "description_en": "Premium spare tire cover for Jetour T2. Protects your spare wheel from sun, rain, and road dust with a sleek look.",
+  "description_ar": "غطاء إطار احتياطي فاخر لجيتور T2. يحمي العجلة الاحتياطية من الشمس والمطر والغبار بمظهر أنيق"
+ },
+ {
+  "id": "9b83fdbf-0c38-4a90-9160-296bb87c82a1",
+  "slug": "mud-guard",
+  "description_en": "Heavy-duty splash guards that protect from road debris, stones, water, and mud. Snap-on design, no drilling required.",
+  "description_ar": "واقيات طين متينة تحمي من الحصى والماء والطين. تصميم سهل بدون حفر"
+ },
+ {
+  "id": "8094a551-78f9-4d95-95be-4c2b3cf4152d",
+  "slug": "brake-caliper",
+  "description_en": "Premium brake caliper protective covers for enhanced style and protection.",
+  "description_ar": "أغطية كاليبر فرامل فاخرة لتعزيز المظهر والحماية"
+ },
+ {
+  "id": "1cfa8e69-e4fb-4735-a793-75d8eed3a8fa",
+  "slug": "door-handle-protector",
+  "description_en": "Stainless steel door handle protectors with wire-drawing technology. Prevents scratches and paint chipping.",
+  "description_ar": "حماية مقابض أبواب من الستانلس ستيل. تمنع الخدوش وتقشر الطلاء"
+ },
+ {
+  "id": "8e046528-94fe-4f19-ad1d-481881477126",
+  "slug": "tow-bar",
+  "description_en": "Factory-direct rear bumper steel tow bar for towing capability. Heavy-duty construction.",
+  "description_ar": "حامل سحب فولاذي خلفي مباشر من المصنع. بناء شديد التحمل"
+ },
+ {
+  "id": "b89f5c79-1fbf-4de2-9555-77ecf2a9a863",
+  "slug": "rox-01-spoiler",
+  "description_en": "Glossy black rear spoiler wing for ROX Adamas. Enhances the sporty look and improves aerodynamics.",
+  "description_ar": "جناح سبويلر خلفي أسود لامع لروكس أداماس. يعزز المظهر الرياضي ويحسن الديناميكا الهوائية"
+ },
+ {
+  "id": "05eae5ff-504b-459a-9861-324e9f55016d",
+  "slug": "screen-protector",
+  "description_en": "Tempered glass screen protector set for Jetour T2 dashboard and instrument cluster. Anti-scratch, anti-fingerprint, HD clarity.",
+  "description_ar": "طقم حماية شاشة زجاج مقوى للوحة القيادة وعداد جيتور T2. مضاد للخدش وبصمات الأصابع، وضوح عالي"
+ },
+ {
+  "id": "00efe5de-3048-4719-a313-adb80fc7eee5",
+  "slug": "central-control-pad",
+  "description_en": "3-piece silicone pad set for ROX 01 central console. Covers wireless charger, cup holder, and armrest box. Non-slip, dustproof, and shockproof. Available in White, Orange, and Black.",
+  "description_ar": "طقم وسادات سيليكون 3 قطع للكونسول المركزي لروكس 01. يغطي الشاحن اللاسلكي وحامل الأكواب وصندوق المسند. مانع للانزلاق ومقاوم للغبار والصدمات. متوفر بالأبيض والبرتقالي والأسود"
+ },
+ {
+  "id": "190d1738-0e80-4cdf-8d85-dd09778e930c",
+  "slug": "rox-01-mud-flaps",
+  "description_en": "4-piece mud flaps set for ROX 01. Protects car fenders from road debris, mud, and water splash.",
+  "description_ar": "طقم واقي طين 4 قطع لروكس 01. يحمي رفارف السيارة من الحصى والطين ورذاذ الماء"
+ },
+ {
+  "id": "6c1c714f-ff96-4f47-8b8b-7f3c404f5aa7",
+  "slug": "rox-01-hr-wheel-spacer",
+  "description_en": "German-made H&R TRAK+ wheel spacers for ROX 01. Improves handling, stability, and gives a wider aggressive stance. Includes lug nuts and hardware.",
+  "description_ar": "فواصل عجلات H&R TRAK+ صناعة ألمانية لروكس 01. تحسّن الثبات والتحكم وتعطي مظهراً عريضاً وعدوانياً. تشمل الصواميل والقطع"
+ },
+ {
+  "id": "8e055e81-e5a4-42d4-bd15-df11f925bb4e",
+  "slug": "rox-01-phone-holder",
+  "description_en": "Custom-fit phone holder bracket for ROX 01. Stable mount with easy access to your phone while driving.",
+  "description_ar": "حامل هاتف مخصص لروكس 01. تثبيت ثابت مع سهولة الوصول للهاتف أثناء القيادة"
+ },
+ {
+  "id": "430348f0-f0c3-40ff-913d-19ced822eb04",
+  "slug": "rox-01-screen-protector",
+  "description_en": "Tempered glass screen protector set for ROX 01 dashboard and instrument cluster. Anti-scratch, anti-fingerprint, HD clarity.",
+  "description_ar": "طقم حماية شاشة زجاج مقوى للوحة القيادة وعداد جيتور روكس 01. مضاد للخدش وبصمات الأصابع، وضوح عالي"
+ },
+ {
+  "id": "cec27b55-ac20-4f10-b949-186bd9c21b3a",
+  "slug": "rox-adamas-mud-flaps",
+  "description_en": "4-piece mud flaps set for ROX 01. Protects car fenders from road debris, mud, and water splash.",
+  "description_ar": "طقم واقي طين 4 قطع لروكس 01. يحمي رفارف السيارة من الحصى والطين ورذاذ الماء"
+ },
+ {
+  "id": "d5e0179d-1dfd-414f-abe9-2866550a2643",
+  "slug": "rox-adamas-brake-caliper",
+  "description_en": "Premium ROX-branded brake caliper covers. Available in multiple colors for a custom sporty look. 1 year warranty included.",
+  "description_ar": "أغطية كاليبر فرامل بعلامة ROX. متوفرة بألوان متعددة لمظهر رياضي مخصص. ضمان سنة"
+ },
+ {
+  "id": "8e28cc85-8aad-455f-9856-062d1eb2c751",
+  "slug": "rox-adamas-phone-holder",
+  "description_en": "Custom-fit phone holder bracket for ROX 01. Stable mount with easy access to your phone while driving.",
+  "description_ar": "حامل هاتف مخصص لروكس 01. تثبيت ثابت مع سهولة الوصول للهاتف أثناء القيادة"
+ },
+ {
+  "id": "8764867d-ef1a-493c-bbdd-bd246d4d3c4f",
+  "slug": "rox-adamas-screen-protector",
+  "description_en": "Tempered glass screen protector set for ROX 01 dashboard and instrument cluster. Anti-scratch, anti-fingerprint, HD clarity.",
+  "description_ar": "طقم حماية شاشة زجاج مقوى للوحة القيادة وعداد جيتور روكس 01. مضاد للخدش وبصمات الأصابع، وضوح عالي"
+ },
+ {
+  "id": "e878198d-5ec6-4232-a5f3-1936977e81d6",
+  "slug": "original-spare-tire-cover",
+  "description_en": "Original gloss black spare tire cover for Jetour T2. OEM-style design with premium finish, direct replacement for the factory spare tire housing.",
+  "description_ar": "غطاء إطار احتياطي أصلي أسود لامع لجيتور T2. تصميم بمواصفات المصنع مع تشطيب فاخر، بديل مباشر لحاوية الإطار الاحتياطي"
+ },
+ {
+  "id": "11b9986a-69b0-410e-bdef-0d473447ca1e",
+  "slug": "key-cover-t2",
+  "description_en": "Premium leather key case for Jetour T2. Handstitched full-flip design with keyring attachment. Available in multiple colors.",
+  "description_ar": "غطاء مفتاح جلد فاخر لجيتور T2. تصميم قلاب كامل مخيط يدوياً مع حلقة مفاتيح. متوفر بعدة ألوان"
+ },
+ {
+  "id": "5fbf885d-4a28-4bb7-bd12-5c389cd23c9a",
+  "slug": "dashcam-mirror-t2",
+  "description_en": "Custom-fit electronic rearview mirror dash cam for Jetour T2 with original cable integration. 2K front recording, 1080P rear streaming, 9.66-inch IPS HD screen with 24-hour parking surveillance.",
+  "description_ar": "كاميرا مرآة رؤية خلفية إلكترونية مخصصة لجيتور T2 مع توصيل كيبل أصلي. تسجيل أمامي 2K، بث خلفي 1080P، شاشة IPS عالية الدقة 9.66 بوصة مع مراقبة وقوف 24 ساعة"
+ },
+ {
+  "id": "991f60a9-3ce0-4311-8f15-90d62df83133",
+  "slug": "defender-headlights-t2",
+  "description_en": "Defender-style LED headlight set for Jetour T2. Round halo DRL design with projector lens for a bold, iconic look. Direct plug-and-play replacement.",
+  "description_ar": "طقم مصابيح أمامية LED بتصميم ديفندر لجيتور T2. تصميم هالة دائرية مع عدسة بروجكتور لمظهر جريء. تركيب مباشر بدون تعديل"
+ },
+ {
+  "id": "38bc372c-12b7-4bed-9503-4de1e19457bc",
+  "slug": "rox-01-car-mat",
+  "description_en": "Custom-fit carpet floor mats for Jetour ROX 01. Full coverage set with anti-slip backing. Available in white, black, and red.",
+  "description_ar": "دعاسات أرضية قماش بمقاس مخصص لجيتور روكس 01. طقم تغطية كاملة مع قاعدة مانعة للانزلاق. متوفرة بالأبيض والأسود والأحمر"
+ },
+ {
+  "id": "68fa244a-1be9-443f-9ca3-db7fa5a7cf19",
+  "slug": "dubai-ambient-panel",
+  "description_en": "Exclusive Dubai Edition side ambient light panel featuring the iconic Dubai skyline with Burj Khalifa, Burj Al Arab, and Jetour T2 silhouette. Multi-color LED illumination.",
+  "description_ar": "لوحة إضاءة جانبية حصرية إصدار دبي تتميز بأفق دبي الشهير مع برج خليفة وبرج العرب وصورة جيتور T2. إضاءة LED متعددة الألوان"
+ },
+ {
+  "id": "a0323979-1a9b-49ea-a862-f8e7dc1701a5",
+  "slug": "rox-01-number-plate-cover",
+  "description_en": "Rear number plate cover for Jetour ROX 01 with ROX branding. Smoked black finish for a clean, premium look.",
+  "description_ar": "غطاء لوحة أرقام خلفي لجيتور روكس 01 مع شعار ROX. تشطيب أسود مدخن لمظهر أنيق وفاخر"
+ },
+ {
+  "id": "7e154e8b-a24e-4a59-a66d-2b94e6db7830",
+  "slug": "original-brake-pad-t2",
+  "description_en": "Original brake pad set for Jetour T2. OEM-spec ceramic brake pads for reliable stopping power and long pad life.",
+  "description_ar": "طقم فحمات فرامل أصلي لجيتور T2. فحمات سيراميك بمواصفات المصنع لقوة فرملة موثوقة وعمر طويل"
+ },
+ {
+  "id": "89dc0bb7-4035-438f-962a-3f3a8e0511b3",
+  "slug": "t2-spoiler",
+  "description_en": "Urban rear spoiler for Jetour T2. Enhances the sporty look and improves aerodynamics with a clean factory-style fit.",
+  "description_ar": "سبويلر خلفي أربان لجيتور T2. يعزز المظهر الرياضي ويحسن الديناميكا الهوائية بتركيب أنيق يشبه المصنع"
+ },
+ {
+  "id": "c6977651-fbfb-44c5-968a-8a827c06af09",
+  "slug": "t2-spoiler-wing",
+  "description_en": "Small rear spoiler for Jetour T2. Subtle upgrade that adds a sporty touch without overpowering the stock look.",
+  "description_ar": "سبويلر خلفي صغير لجيتور T2. ترقية خفية تضيف لمسة رياضية دون المبالغة"
+ },
+ {
+  "id": "13270320-4e59-4ad2-beb3-8c53d2297304",
+  "slug": "side-ladder-t2",
+  "description_en": "Side entry ladder for Jetour T2. Makes entry and exit easier, especially with a lifted suspension. Durable construction with secure mount.",
+  "description_ar": "سلم جانبي لجيتور T2. يسهل الصعود والنزول خاصة مع تعليق مرتفع. بناء متين مع تثبيت آمن"
+ },
+ {
+  "id": "e4be5412-4c0f-4d39-90f1-91e34a961afa",
+  "slug": "side-storage-box-t2",
+  "description_en": "Side storage box for Jetour T2. Adds practical storage space to the exterior of your vehicle. Durable weatherproof construction.",
+  "description_ar": "صندوق تخزين جانبي لجيتور T2. يضيف مساحة تخزين عملية لخارج سيارتك. بناء متين مقاوم للطقس"
+ },
+ {
+  "id": "9de6182f-4897-4c58-aea3-e55f3f34e13c",
+  "slug": "rox-01-rear-fender-liner",
+  "description_en": "Rear fender liner for Jetour ROX 01. Protects the inner fender from mud, rocks, and road debris. Durable plastic construction with direct-fit installation.",
+  "description_ar": "بطانة رفرف خلفي لجيتور روكس 01. تحمي الرفرف الداخلي من الطين والحصى وحطام الطريق. بلاستيك متين بتركيب مباشر"
+ },
+ {
+  "id": "6d2dbe8d-c154-4dfd-be8b-f1aff50e9faf",
+  "slug": "rox-01-badge-emblem",
+  "description_en": "Chrome 'ROX 01' badge emblem lettering set. 3D chrome finish with self-adhesive backing for easy installation.",
+  "description_ar": "طقم شعار حروف ROX 01 كروم. تشطيب كروم ثلاثي الأبعاد مع لاصق ذاتي لتركيب سهل"
+ },
+ {
+  "id": "27bdae11-ae60-45c7-86ee-0fbaa6ae4515",
+  "slug": "air-filter-t2",
+  "description_en": "Genuine Jetour air filter for Jetour T2. OEM replacement panel filter for clean engine airflow and optimal performance.",
+  "description_ar": "فلتر هواء أصلي جيتور لجيتور T2. فلتر استبدال أصلي للتدفق الهوائي النظيف للمحرك وأفضل أداء"
+ },
+ {
+  "id": "84b62ccc-8341-41cd-9d9d-6f9ba38471b3",
+  "slug": "antenna-t2",
+  "description_en": "Short aftermarket whip antenna replacement with roof-rail mounting bracket. Improves signal reception while giving a cleaner, lower-profile look than the factory antenna.",
+  "description_ar": "هوائي بديل قصير مع حامل تركيب على سكة السقف. يحسّن استقبال الإشارة ويعطي مظهراً أنيقاً وأقل ارتفاعاً من الهوائي الأصلي"
+ },
+ {
+  "id": "afce1be6-4f91-4e4f-b3e5-4f5d267dcf54",
+  "slug": "rim-t2-zs019",
+  "description_en": "20\" 5-spoke alloy rim set (4 pieces) for Jetour T2. 20x9, 5x108, ET:35, CB:73.1. Hyper black with machined lip. Sporty concave design.",
+  "description_ar": "طقم جنوط 20 بوصة 5 أذرع (4 قطع) لجيتور T2. 20x9، 5x108، ET:35، CB:73.1. أسود هايبر مع حافة مصقولة. تصميم رياضي مقعر"
+ },
+ {
+  "id": "8741088d-07f0-4954-ac5f-e81593615d40",
+  "slug": "rox-adamas-grill-protector",
+  "description_en": "Honeycomb mesh front grill protector for Jetour ROX Adamas. Shields the radiator and grille from stone chips, insects, and road debris while keeping the factory look.",
+  "description_ar": "واقي شبك أمامي بنمط خلية نحل لجيتور روكس أداماس. يحمي الشبك والرديتر من الحصى والحشرات والمخلفات مع الحفاظ على المظهر الأصلي"
+ },
+ {
+  "id": "17a9b390-e9db-43fa-aa3b-d46a0a8e4094",
+  "slug": "side-step-cover-t2",
+  "description_en": "Jetour-branded side step cover / running board for Jetour T2. Sleek black design with reflective strips for easy entry and a premium side profile.",
+  "description_ar": "غطاء درجة جانبية بشعار جيتور لجيتور T2. تصميم أسود أنيق مع شرائط عاكسة للصعود السهل ومظهر جانبي فاخر"
+ },
+ {
+  "id": "eeb1ca02-50c7-460a-9956-6e725295942d",
+  "slug": "ac-filter-t2",
+  "description_en": "Genuine Jetour cabin AC filter for Jetour T2. OEM replacement filter for clean fresh air inside the cabin, blocking dust and allergens.",
+  "description_ar": "فلتر مكيف هواء أصلي جيتور لجيتور T2. فلتر استبدال أصلي لهواء نظيف ومنعش داخل المقصورة، يمنع الغبار والمسببات الحساسية"
+ },
+ {
+  "id": "f4b44858-ed1d-4475-9a88-c6ff3d3943c6",
+  "slug": "rox-01-roof-heat-rejection",
+  "description_en": "Suede-fabric anti-UV sunroof sunshade set for ROX 01 Adamas. Mounts by electrostatic adsorption — no glue, no drilling. Blocks heat and UV while keeping the sunroof fully operational.",
+  "description_ar": "طقم مظلات فتحة سقف من قماش سويدي مضاد للأشعة فوق البنفسجية لروكس 01 أداماس. يثبت بالالتصاق الكهروستاتيكي بدون غراء أو حفر. يحجب الحرارة والأشعة فوق البنفسجية مع إبقاء فتحة السقف تعمل بكامل طاقتها"
+ },
+ {
+  "id": "9d96c242-7e5c-40b5-ae1e-c572ca2cd121",
+  "slug": "rox-adamas-roof-heat-rejection",
+  "description_en": "Suede-fabric anti-UV sunroof sunshade set for ROX 01 Adamas. Mounts by electrostatic adsorption — no glue, no drilling. Blocks heat and UV while keeping the sunroof fully operational.",
+  "description_ar": "طقم مظلات فتحة سقف من قماش سويدي مضاد للأشعة فوق البنفسجية لروكس 01 أداماس. يثبت بالالتصاق الكهروستاتيكي بدون غراء أو حفر. يحجب الحرارة والأشعة فوق البنفسجية مع إبقاء فتحة السقف تعمل بكامل طاقتها"
+ },
+ {
+  "id": "01adb610-e0b7-4cec-aaaa-3f618acc1932",
+  "slug": "rim-t2-2112",
+  "description_en": "20\" Fuel-style alloy rim set (4 pieces) for Jetour T2. 20x9, 5x114/108, ET:15, CB:73. Gloss black with milling detail. 4x4 off-road design.",
+  "description_ar": "طقم جنوط 20 بوصة (4 قطع) لجيتور T2. 20x9، 5x114/108، ET:15، CB:73. أسود لامع مع تفاصيل مطحونة. تصميم 4x4 للطرق الوعرة"
+ },
+ {
+  "id": "37445656-a043-4b73-8be3-b8dd734e4957",
+  "slug": "rim-t2-xf015",
+  "description_en": "20\" alloy rim set (4 pieces) for Jetour T2. 20x8, 5x108, ET:35, CB:73.1. Hyper black with fine multi-spoke mesh pattern.",
+  "description_ar": "طقم جنوط 20 بوصة (4 قطع) لجيتور T2. 20x8، 5x108، ET:35، CB:73.1. أسود هايبر مع نمط شبكي متعدد الأذرع"
+ },
+ {
+  "id": "bd4b9193-9f8b-47d5-b13e-e7e6edd72759",
+  "slug": "rim-t2-fc030",
+  "description_en": "20\" alloy rim set (4 pieces) for Jetour T2. 20x8.5, 5x108, ET:35, CB:73.1. Hyper black with clean split 10-spoke design.",
+  "description_ar": "طقم جنوط 20 بوصة (4 قطع) لجيتور T2. 20x8.5، 5x108، ET:35، CB:73.1. أسود هايبر مع تصميم 10 أذرع مقسمة"
+ },
+ {
+  "id": "baa9b403-ca26-4832-bd1e-583902bdb573",
+  "slug": "rim-rox01-yf5705",
+  "description_en": "22\" alloy rim set (4 pieces) for Jetour ROX 01. 22x9, 5x120, ET:35, CB:72. Matt black with milling spoke detail. AMG-style star design.",
+  "description_ar": "طقم جنوط 22 بوصة (4 قطع) لجيتور روكس 01. 22x9، 5x120، ET:35، CB:72. أسود مطفي مع تفاصيل أذرع مطحونة. تصميم نجمة بأسلوب AMG"
+ },
+ {
+  "id": "6e265647-7199-4565-8c71-649a76e0409b",
+  "slug": "rim-rox01-536",
+  "description_en": "22\" alloy rim set (4 pieces) for Jetour ROX 01. 22x8.5, 5x112/120, ET:38, CB:74.1. Full gloss black with bold swirl spoke design.",
+  "description_ar": "طقم جنوط 22 بوصة (4 قطع) لجيتور روكس 01. 22x8.5، 5x112/120، ET:38، CB:74.1. أسود لامع مع تصميم أذرع حلزونية جريئة"
+ },
+ {
+  "id": "6e64dee7-a061-49e8-8a58-907492322b0f",
+  "slug": "rim-rox01-m121",
+  "description_en": "22\" MKW alloy rim set (4 pieces) for Jetour ROX 01. 22x9, 5x115/120, ET:18, CB:74.1. Gloss black with machined face. Angular geometric design.",
+  "description_ar": "طقم جنوط MKW 22 بوصة (4 قطع) لجيتور روكس 01. 22x9، 5x115/120، ET:18، CB:74.1. أسود لامع مع وجه مصقول. تصميم هندسي زاوي"
+ },
+ {
+  "id": "5c864863-7149-472b-ad8e-211ac11abb4b",
+  "slug": "rim-rox01-m122",
+  "description_en": "22\" MKW alloy rim set (4 pieces) for Jetour ROX 01. 22x9, 5x115/120, ET:18, CB:74.1. Gloss black with machined face. Multi-spoke turbine design.",
+  "description_ar": "طقم جنوط MKW 22 بوصة (4 قطع) لجيتور روكس 01. 22x9، 5x115/120، ET:18، CB:74.1. أسود لامع مع وجه مصقول. تصميم توربين متعدد الأذرع"
+ },
+ {
+  "id": "7d423b1d-2325-4ab9-8050-68f3505a3ecd",
+  "slug": "rim-t2-0376",
+  "description_en": "20\" multi-spoke alloy rim set (4 pieces) for Jetour T2. 20x9, 5x108, ET:35, CB:65.1. Hyper black finish with directional spoke pattern.",
+  "description_ar": "طقم جنوط 20 بوصة متعددة الأذرع (4 قطع) لجيتور T2. 20x9، 5x108، ET:35، CB:65.1. أسود هايبر مع نمط أذرع اتجاهي"
+ },
+ {
+  "id": "0fa6537b-adce-40ea-b56c-416f163d128a",
+  "slug": "rim-t2-0319",
+  "description_en": "20\" alloy rim set (4 pieces) for Jetour T2. 20x8, 5x108, ET:45, CB:63.3. Full gloss black with angular Y-spoke design.",
+  "description_ar": "طقم جنوط 20 بوصة (4 قطع) لجيتور T2. 20x8، 5x108، ET:45، CB:63.3. أسود لامع بالكامل مع تصميم أذرع Y زاوية"
+ },
+ {
+  "id": "52736fa8-907b-4f2a-93df-60c5c2e139f0",
+  "slug": "under-seats-cover",
+  "description_en": "Protective under-seat covers for Jetour T2. Prevents dust, debris, and small items from getting under your seats.",
+  "description_ar": "أغطية حماية أسفل المقاعد لجيتور T2. تمنع الغبار والأوساخ والأغراض الصغيرة من الوصول تحت المقاعد"
+ },
+ {
+  "id": "9a6a7b1e-88f4-426f-aa75-4c1484bfeef8",
+  "slug": "hr-wheel-spacer",
+  "description_en": "German-made H&R TRAK+ wheel spacers for Jetour T2. Improves handling, stability, and gives a wider aggressive stance. Includes lug nuts and hardware.",
+  "description_ar": "فواصل عجلات H&R TRAK+ صناعة ألمانية لجيتور T2. تحسّن الثبات والتحكم وتعطي مظهراً عريضاً وعدوانياً. تشمل الصواميل والقطع"
+ },
+ {
+  "id": "a60dd6c9-c419-4f89-a951-352bbe7eb707",
+  "slug": "rox-01-brake-caliper",
+  "description_en": "Premium ROX-branded brake caliper covers. Available in multiple colors for a custom sporty look. 1 year warranty included.",
+  "description_ar": "أغطية كاليبر فرامل بعلامة ROX. متوفرة بألوان متعددة لمظهر رياضي مخصص. ضمان سنة"
+ },
+ {
+  "id": "ee968e1b-c271-4972-b3a4-dee407b6354e",
+  "slug": "rox-adamas-hr-wheel-spacer",
+  "description_en": "German-made H&R TRAK+ wheel spacers for ROX 01. Improves handling, stability, and gives a wider aggressive stance. Includes lug nuts and hardware.",
+  "description_ar": "فواصل عجلات H&R TRAK+ صناعة ألمانية لروكس 01. تحسّن الثبات والتحكم وتعطي مظهراً عريضاً وعدوانياً. تشمل الصواميل والقطع"
+ },
+ {
+  "id": "1b3ea457-c481-4b84-bfba-fc5cc2fbb3cf",
+  "slug": "car-mat-2ply-t2",
+  "description_en": "Premium 2-ply 3D molded car floor mats for Jetour T2. Water resistant with raised edges for full protection against spills, mud, and dirt.",
+  "description_ar": "دعاسات أرضية ثلاثية الأبعاد بطبقتين لجيتور T2. مقاومة للماء مع حواف مرتفعة لحماية كاملة من الانسكابات والطين والأوساخ"
+ },
+ {
+  "id": "d398ac90-9dfb-4683-8f87-57ae6e92a15f",
+  "slug": "rim-rox01-0389",
+  "description_en": "22\" Maybach-style alloy rim set (4 pieces) for Jetour ROX 01. 22x9, 5x120, ET:35, CB:72.5. Black machined face with classic multi-spoke turbine design.",
+  "description_ar": "طقم جنوط 22 بوصة بأسلوب مايباخ (4 قطع) لجيتور روكس 01. 22x9، 5x120، ET:35، CB:72.5. أسود مع وجه مصقول وتصميم توربين كلاسيكي"
+ },
+ {
+  "id": "8aa94083-764e-4b59-850e-5d18847584c7",
+  "slug": "rim-t2-iv539",
+  "description_en": "20\" Jetour-branded 5-spoke alloy rim set (4 pieces) for Jetour T2. 20×8.5, 5×108, ET:45, CB:60. Full matte black with bold Defender-style 5-spoke design.",
+  "description_ar": "طقم جنوط 20 بوصة 5 أذرع بشعار جيتور (4 قطع) لجيتور T2. 20×8.5، 5×108، ET:45، CB:60. أسود مطفي كامل بتصميم 5 أذرع جريء بأسلوب ديفندر"
+ },
+ {
+  "id": "74c0c735-2fdb-4677-8570-7962aa86e7e6",
+  "slug": "roof-light-t2",
+  "description_en": "Defender-style LED roof light spotlight retrofit for Jetour T2. High-output searchlights mounted on the roof bar for maximum visibility off-road and on-road.",
+  "description_ar": "مصابيح سقف LED بتصميم ديفندر لجيتور T2. مصابيح بحث عالية الإخراج مثبتة على بار السقف لأقصى رؤية في الطرق الوعرة والعادية"
+ },
+ {
+  "id": "d6d8c777-82d1-4208-9a85-168dd21a7426",
+  "slug": "ambient-lighting",
+  "description_en": "Custom-fit ambient lighting with multi-color adjustment and stepless brightness control. Non-destructive installation.",
+  "description_ar": "إضاءة محيطية مخصصة مع تعديل متعدد الألوان والتحكم في السطوع. تركيب بدون تعديل"
+ },
+ {
+  "id": "1f91d940-5959-459f-8f64-f6bf2a54932d",
+  "slug": "defender-tail-lights-t2",
+  "description_en": "Defender-style LED tail lights for Jetour T2. Square red LED signature with smoked black housing for a rugged, premium look. Direct replacement.",
+  "description_ar": "مصابيح خلفية LED بتصميم ديفندر لجيتور T2. توقيع LED أحمر مربع مع إطار أسود مدخن لمظهر متين وفاخر. بديل مباشر"
+ },
+ {
+  "id": "cd14ce65-e685-4b5d-a179-a552f21eaf70",
+  "slug": "rox-01-antenna",
+  "description_en": "Short aftermarket whip antenna replacement with roof-rail mounting bracket. Improves signal reception while giving a cleaner, lower-profile look than the factory antenna.",
+  "description_ar": "هوائي بديل قصير مع حامل تركيب على سكة السقف. يحسّن استقبال الإشارة ويعطي مظهراً أنيقاً وأقل ارتفاعاً من الهوائي الأصلي"
+ },
+ {
+  "id": "16753b9c-2e42-4d83-b9d7-e3da2f8b5d99",
+  "slug": "rim-t2-3134",
+  "description_en": "20\" mesh-style alloy rim set (4 pieces) for Jetour T2. 20x8.5, 5x108, ET:45, CB:63.4. Gloss carbon finish with intricate mesh spoke design.",
+  "description_ar": "طقم جنوط 20 بوصة شبكية (4 قطع) لجيتور T2. 20x8.5، 5x108، ET:45، CB:63.4. كربون لامع مع تصميم أذرع شبكية"
+ },
+ {
+  "id": "4a961a69-1469-44db-b5f8-2b297d1d2b60",
+  "slug": "phone-holder",
+  "description_en": "Custom-fit phone holder mount for Jetour T2. Screen-mounted bracket with multiple holder options including wireless fast charger.",
+  "description_ar": "حامل هاتف مخصص لجيتور T2. قاعدة تثبيت على الشاشة مع خيارات متعددة بما في ذلك شاحن لاسلكي سريع"
+ },
+ {
+  "id": "79329247-24c8-47b3-b6a3-67147f04215c",
+  "slug": "car-mat-t2",
+  "description_en": "Custom-fit carpet floor mats for Jetour T2 with embroidered T2 logo. Soft fabric finish with anti-slip backing.",
+  "description_ar": "دعاسات أرضية قماش بمقاس مخصص لجيتور T2 مع شعار T2 مطرز. تشطيب قماشي ناعم مع قاعدة مانعة للانزلاق"
+ },
+ {
+  "id": "7e7c71d5-be24-4186-a16a-f3d1252330f2",
+  "slug": "defender-grill-t2",
+  "description_en": "Full Defender-style front grille and bumper kit for Jetour T2. Transforms the front fascia into an aggressive, rugged Defender-inspired look. Includes grille, lower bumper trim, and corner pieces.",
+  "description_ar": "كيت شبك أمامي ومصد بتصميم ديفندر لجيتور T2. يحوّل مقدمة السيارة إلى مظهر ديفندر متين وعدواني. يشمل الشبك والمصد السفلي وقطع الزوايا"
+ },
+ {
+  "id": "aa771cc8-c9c3-4525-bd99-8c86a0b1671d",
+  "slug": "rox-01-adamas-spare-tire-cover",
+  "description_en": "Premium glossy hard-shell spare tyre cover for ROX Adamas. Protects the spare wheel from dust, dirt, UV rays, and harsh weather with a factory-matching finish. Available in Black, Gold, and White.",
+  "description_ar": "غطاء إطار احتياطي فاخر بقشرة صلبة لامعة لروكس أداماس. يحمي الإطار الاحتياطي من الغبار والأتربة والأشعة فوق البنفسجية والعوامل الجوية القاسية بتشطيب يطابق مصنع السيارة. متوفر بالأسود والذهبي والأبيض"
+ },
+ {
+  "id": "b5b14538-035f-4c63-9734-6631898d62d8",
+  "slug": "rox-adamas-antenna",
+  "description_en": "Short aftermarket whip antenna replacement with roof-rail mounting bracket. Improves signal reception while giving a cleaner, lower-profile look than the factory antenna.",
+  "description_ar": "هوائي بديل قصير مع حامل تركيب على سكة السقف. يحسّن استقبال الإشارة ويعطي مظهراً أنيقاً وأقل ارتفاعاً من الهوائي الأصلي"
+ },
+ {
+  "id": "88581de9-f8c1-4abd-91cc-cb33346b747c",
+  "slug": "rox-01-grill-protector",
+  "description_en": "Honeycomb mesh front grill protector for Jetour ROX 01. Shields the radiator and grille from stone chips, insects, and road debris while keeping the factory look.",
+  "description_ar": "واقي شبك أمامي بنمط خلية نحل لجيتور روكس 01. يحمي الشبك والرديتر من الحصى والحشرات والمخلفات مع الحفاظ على المظهر الأصلي"
+ },
+ {
+  "id": "478bb1cc-a043-4125-8255-d0ddef27e375",
+  "slug": "byd-leopard-5-phone-holder",
+  "description_en": "Custom-fit dashboard phone holder mount for BYD Leopard 5. Clips securely above the center screen for a stable, no-drill install.",
+  "description_ar": "حامل هاتف مخصص للوحة القيادة لبي واي دي ليوبارد 5. يثبت بأمان فوق الشاشة المركزية بتركيب ثابت بدون حفر."
+ },
+ {
+  "id": "f223bf33-3086-4c2c-9625-34298a3fb6a4",
+  "slug": "byd-leopard-5-mud-flaps",
+  "description_en": "4-piece mud flaps set for BYD Leopard 5. Protects fenders from mud, stones, and water splash. Direct-fit, no drilling required.",
+  "description_ar": "طقم واقي طين 4 قطع لبي واي دي ليوبارد 5. يحمي الرفارف من الطين والحصى ورذاذ الماء. تركيب مباشر بدون حفر."
+ },
+ {
+  "id": "9dad5c13-41b6-4f7d-93b7-0889e39e64f7",
+  "slug": "byd-leopard-5-spoiler",
+  "description_en": "Glossy black rear spoiler wing for BYD Leopard 5. Sport-style tailgate-mounted design that enhances the rugged look.",
+  "description_ar": "جناح سبويلر خلفي أسود لامع لبي واي دي ليوبارد 5. تصميم رياضي يعزز المظهر القوي للسيارة."
+ },
+ {
+  "id": "153a94d7-ddc3-4268-9370-210f879a9aad",
+  "slug": "byd-leopard-5-hr-wheel-spacer",
+  "description_en": "German-made H&R TRAK+ wheel spacers for BYD Leopard 5. Improves handling, stability, and gives a wider aggressive stance. Includes lug nuts and hardware. 5-year warranty.",
+  "description_ar": "فواصل عجلات H&R TRAK+ صناعة ألمانية لبي واي دي ليوبارد 5. تحسّن الثبات والتحكم وتعطي مظهراً عريضاً وعدوانياً. تشمل الصواميل والقطع. ضمان 5 سنوات."
+ },
+ {
+  "id": "4200e512-9322-4962-b359-eb8c262ad302",
+  "slug": "byd-leopard-7-mud-flaps",
+  "description_en": "4-piece mud flaps set for BYD Leopard 7. Protects fenders from mud, stones, and water splash. Direct-fit, no drilling required.",
+  "description_ar": "طقم واقي طين 4 قطع لبي واي دي ليوبارد 7. يحمي الرفارف من الطين والحصى ورذاذ الماء. تركيب مباشر بدون حفر."
+ },
+ {
+  "id": "ebf492dd-5b65-4f1b-9fa7-2d42eca70783",
+  "slug": "byd-leopard-7-spoiler",
+  "description_en": "Glossy black roof-mounted rear spoiler for BYD Leopard 7. Bold sporty roofline upgrade with an integrated design.",
+  "description_ar": "سبويلر سقف خلفي أسود لامع لبي واي دي ليوبارد 7. يعزز مظهر السيارة الرياضي بتصميم متكامل مع السقف."
+ },
+ {
+  "id": "8517c57d-64b0-4845-92e3-2aa5bf4810ad",
+  "slug": "byd-leopard-7-hr-wheel-spacer",
+  "description_en": "German-made H&R TRAK+ wheel spacers for BYD Leopard 7. Improves handling, stability, and gives a wider aggressive stance. Includes lug nuts and hardware. 5-year warranty.",
+  "description_ar": "فواصل عجلات H&R TRAK+ صناعة ألمانية لبي واي دي ليوبارد 7. تحسّن الثبات والتحكم وتعطي مظهراً عريضاً وعدوانياً. تشمل الصواميل والقطع. ضمان 5 سنوات."
+ }
+]
